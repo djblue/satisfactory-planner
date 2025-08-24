@@ -1,0 +1,11 @@
+.calva/
+.clj-kondo/.cache/
+.cpcache/
+.DS_Store
+.lein-repl-history
+.lsp/
+.nrepl-port
+.portal/
+node_modules/
+resources/img/
+target/
